@@ -1,0 +1,74 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.senha-container{
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+.cadastro-container{
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+.logo-section{
+    order: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    
+    border-right: 2px solid #169EE1;
+}
+.email-section{
+    order: 1;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-left: 2px solid #169EE1;
+}
+.logo{
+    
+    display: flex;
+    width: 500px;
+    height: 500px;
+}
+.form{
+    display: flex;
+    order: 1;
+    justify-content: center;
+}
+.main-form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+
+}
+.main-form input{
+  margin-top: 20px;  
+  width: 700px;
+  padding: 15px 10px;
+  border: 1px solid #169EE1;
+  border-radius: 8px; 
+  font-size: 18px;
+  transition: opacity 0.3s ease;
+}
+input:hover{
+    transition: 0.3;
+}
+.btn{
+  background-color: #169EE1; 
+  color: #ffffff;
+  margin-top: 10px;
+}
+input[type="checkbox"]{
+    width: auto;
+    margin: 0;
+}
+.termos{
+    flex-wrap: nowrap;
+}
