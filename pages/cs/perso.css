@@ -1,74 +1,103 @@
-*{
+
+* {
     padding: 0;
     margin: 0;
+    box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
 }
-.senha-container{
+
+
+.cadastro-container {
     display: flex;
     width: 100%;
     min-height: 100vh;
 }
-.cadastro-container{
+
+.senha-container {
     display: flex;
     width: 100%;
     min-height: 100vh;
 }
-.logo-section{
-    order: 1;
+
+
+.logo-section {
     display: flex;
     justify-content: center;
     align-items: center;
     width: 50%;
-    
     border-right: 2px solid #169EE1;
+    padding: 20px;
 }
-.email-section{
-    order: 1;
+
+.logo img {
+    max-width: 450px; 
+    height: auto;     
+}
+
+
+
+.email-section {
     width: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
     border-left: 2px solid #169EE1;
+    padding: 20px;
 }
-.logo{
-    
+
+.form {
     display: flex;
-    width: 500px;
-    height: 500px;
-}
-.form{
-    display: flex;
-    order: 1;
     justify-content: center;
+    width: 100%;
 }
-.main-form{
+
+.main-form {
     display: flex;
     flex-direction: column;
     gap: 12px;
     width: 100%;
+    max-width: 500px; 
+}
 
+
+.main-form input {
+    margin-top: 10px;
+    width: 100%;
+    padding: 12px 10px;
+    border: 1px solid #169EE1;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
-.main-form input{
-  margin-top: 20px;  
-  width: 700px;
-  padding: 15px 10px;
-  border: 1px solid #169EE1;
-  border-radius: 8px; 
-  font-size: 18px;
-  transition: opacity 0.3s ease;
+
+.main-form input:focus {
+    border-color: #0d7bbd;
+    box-shadow: 0 0 5px rgba(22, 158, 225, 0.5);
+    outline: none;
 }
-input:hover{
-    transition: 0.3;
+
+
+.btn {
+    background-color: #169EE1;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
-.btn{
-  background-color: #169EE1; 
-  color: #ffffff;
-  margin-top: 10px;
+
+.btn:hover {
+    background-color: #0d7bbd;
 }
-input[type="checkbox"]{
+
+
+input[type="checkbox"] {
     width: auto;
-    margin: 0;
+    margin-right: 8px;
 }
-.termos{
-    flex-wrap: nowrap;
+
+.termos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
 }
